@@ -1,4 +1,4 @@
-Olá! Eu sou o Mauricio Rego Siqueira 👋
+Olá! Eu sou o Mauricio Rego Siqueira
 
 🎓 Graduado em Análise e Desenvolvimento de Sistemas (ADS)
 💻 Analista de Suporte de TI | Em transição e foco para Python & Back-end
